@@ -292,10 +292,6 @@ some of CPython's modules (for example, ``zlib``).
             ./configure --config-cache \
                         --with-pydebug
 
-   And finally, run ``make``::
-
-      $ make -s -j8
-
    There will sometimes be optional modules added for a new release which
    won't yet be identified in the OS-level build dependencies. In those cases,
    just ask for assistance in the *Core Development* category on :ref:`help-discourse`.
