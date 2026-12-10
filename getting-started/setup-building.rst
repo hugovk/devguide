@@ -30,8 +30,6 @@ and are provided for development and testing purposes only.
 Install Git
 ===========
 
-.. c_install_git_start
-
 CPython is developed using `Git <https://git-scm.com>`__ for version control. The Git
 command line program is named ``git``; this is also used to refer to Git
 itself. Git is easily available for all common operating systems.
@@ -54,14 +52,10 @@ itself. Git is easily available for all common operating systems.
   ``git push``, or ``git fetch``.  On Windows, you should also
   :ref:`enable autocrlf <autocrlf>`.
 
-.. c_install_git_end
-
 .. _checkout:
 
 Get the source code
 ===================
-
-.. c_get_source_code_start
 
 The CPython repo is hosted on GitHub. To get a copy of the source code you should
 :ref:`fork the Python repository on GitHub <fork-cpython>`, :ref:`create a local
@@ -142,14 +136,10 @@ To make sure your code is linted correctly, we recommend setting up
 
 Now pre-commit will run automatically on ``git commit``.
 
-.. c_get_source_code_end
-
 .. _compiling:
 
 Compile and build
 =================
-
-.. c_compile_and_build_start
 
 CPython provides several compilation flags which help with debugging various
 things. While all of the known flags can be found in the
@@ -745,8 +735,6 @@ run on a physical device. See the `iOS README
 <https://github.com/python/cpython/blob/main/Platforms/Apple/iOS/README.md#debugging-test-failures>`__
 for details.
 
-.. c_compile_and_build_end
-
 .. _build-dependencies:
 .. _deps-on-linux:
 .. _macOS and OS X:
@@ -754,8 +742,6 @@ for details.
 
 Install dependencies
 ====================
-
-.. c_install_dependencies_start
 
 This section explains how to install libraries which are needed to compile
 some of CPython's modules (for example, ``zlib``).
@@ -951,14 +937,10 @@ some of CPython's modules (for example, ``zlib``).
    .. _scripts for building iOS dependencies: https://github.com/beeware/cpython-apple-source-deps
    .. _pre-compiled iOS binaries: https://github.com/beeware/cpython-apple-source-deps/releases
 
-.. c_install_dependencies_end
-
 .. _regenerate_configure:
 
 Regenerate ``configure``
 ========================
-
-.. c_regenerate_configure_start
 
 If a change is made to Python which relies on some POSIX system-specific
 functionality (such as using a new system call), it is necessary to update the
@@ -998,12 +980,8 @@ and make sure the :file:`pkg.m4` macro file located in the appropriate
    :program:`autoreconf` runs :program:`autoconf` and a number of other tools
    repeatedly as appropriate.
 
-.. c_regenerate_configure_end
-
 Regenerate the ABI dump
 =======================
-
-.. c_regenerate_abi_start
 
 Maintenance branches (not ``main``) have a special file located in
 ``Doc/data/pythonX.Y.abi`` that allows us to know if a given pull request
@@ -1041,14 +1019,10 @@ Note that the ``ubuntu`` version used to execute the script matters and
 **must** match the version used by the CI to check the ABI. See the
 ``.github/workflows/build.yml`` file for more information.
 
-.. c_regenerate_abi_end
-
 .. _build_troubleshooting:
 
 Troubleshoot the build
 ======================
-
-.. c_build_troubleshooting_start
 
 This section lists some of the common problems that may arise during the
 compilation of Python, with proposed solutions.
@@ -1068,8 +1042,6 @@ To overcome this problem, auto-generated files are also checked into the
 Git repository. So if you don't touch the auto-generation scripts, there's
 no real need to auto-generate anything.
 
-.. c_build_troubleshooting_end
-
 Editors and tools
 =================
 
@@ -1084,8 +1056,6 @@ is needed for coding *in* Python, see :ref:`resources`.
 
 Directory structure
 ===================
-
-.. c_directory_structure_start
 
 There are several top-level directories in the CPython source tree. Knowing what
 each one is meant to hold will help you find where a certain piece of
@@ -1141,8 +1111,6 @@ every rule.
 ``Tools``
      Various tools that are (or have been) used to maintain Python.
 
-.. c_directory_structure_end
-
 
 .. _using-a-container:
 
@@ -1157,8 +1125,6 @@ the `cpython-devcontainers repo`_ in some way.
 
 Contribute using GitHub Codespaces
 ----------------------------------
-
-.. c_codespaces_start
 
 .. _codespaces-whats-codespaces:
 
@@ -1234,7 +1200,6 @@ select the option ``Open in VS Code``. You will still be working on the remote
 codespace instance, thus using the remote instance's compute power. The compute
 power may be a much higher spec than your local machine which can be helpful.
 
-.. c_codespaces_end
 
 .. _devcontainer-directly:
 
